@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", sans-serif;
+  background: #f3f7fb;
+  color: #243442;
+}
+
+.page {
+  max-width: 760px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 16px 40px rgba(34, 54, 73, 0.12);
+}
+
+.subtitle {
+  color: #546473;
+}
+
+.row {
+  display: flex;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+input {
+  flex: 1;
+  padding: 0.9rem 1rem;
+  border: 1px solid #c8d5e1;
+  border-radius: 12px;
+}
+
+button {
+  padding: 0.9rem 1.1rem;
+  border: 0;
+  border-radius: 12px;
+  background: #1e6fb8;
+  color: white;
+  cursor: pointer;
+}
+
+li {
+  margin: 0.5rem 0;
+}

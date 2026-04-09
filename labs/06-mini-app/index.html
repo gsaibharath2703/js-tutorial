@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 06 - Mini App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>Hackathon Task Tracker</h1>
+      <p>Build a tiny app with DOM updates, form input, events, and local storage.</p>
+    </header>
+
+    <form id="taskForm" class="task-form">
+      <input id="taskTitle" type="text" placeholder="Task title">
+      <select id="taskPriority">
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <section class="panel">
+      <div class="panel-top">
+        <h2>Tasks</h2>
+        <button id="clearTasksButton" type="button">Clear All</button>
+      </div>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

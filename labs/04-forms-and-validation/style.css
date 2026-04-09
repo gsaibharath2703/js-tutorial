@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(120deg, #dff2e1, #e0ecfb);
+  color: #20313f;
+}
+
+.page {
+  max-width: 620px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 16px 45px rgba(32, 49, 63, 0.12);
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+}
+
+input,
+button {
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid #c3d6e7;
+}
+
+button {
+  border: 0;
+  background: #205d89;
+  color: white;
+  cursor: pointer;
+}
+
+.message {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: #f6fafc;
+}
