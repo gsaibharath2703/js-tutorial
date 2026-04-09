@@ -2,6 +2,7 @@
 // Goal: Understand what JavaScript is, where it runs, and how this course is structured.
 // Slide coverage: course intro and first runtime basics.
 
+// JavaScript is the programming language of the web.
 // JavaScript runs in browsers and also in environments like Node.js.
 // Browser JavaScript can change web pages.
 // Node.js lets you run JavaScript from the terminal.
